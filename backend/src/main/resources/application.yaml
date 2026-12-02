@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: oficina
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:15432/oficina}
+    username: ${DB_USER:oficina}
+    password: ${DB_PASSWORD:oficina_local}
+  mvc:
+    problemdetails:
+      enabled: true
+server:
+  port: ${SERVER_PORT:8080}
+  servlet:
+    session:
+      timeout: 30m
+      cookie:
+        http-only: true
+        same-site: lax
+        secure: ${SESSION_COOKIE_SECURE:false}
+  error:
+    include-message: never
+workshop:
+  staff-email: ${WORKSHOP_STAFF_EMAIL:}
+  staff-password: ${WORKSHOP_STAFF_PASSWORD:}
+  mechanic-email: ${WORKSHOP_MECHANIC_EMAIL:}
+  mechanic-password: ${WORKSHOP_MECHANIC_PASSWORD:}
