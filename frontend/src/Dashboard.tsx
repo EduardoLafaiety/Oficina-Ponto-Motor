@@ -1,4 +1,4 @@
-import { CalendarDays, CarFront, ChevronRight, ClipboardList, Clock3, PackageCheck, Plus, Search, Wrench } from 'lucide-react'
+import { ArrowRight, CalendarDays, CarFront, ChevronRight, ClipboardList, Clock3, FileText, PackageCheck, Plus, Search, Wrench } from 'lucide-react'
 import { useState } from 'react'
 import { useQuery } from './api'
 import { Badge, Empty, QueryState } from './components'
@@ -28,6 +28,20 @@ export function Dashboard({ role }: { role: Role }) {
       </div>
       {role === 'ATENDENTE' && <a className="button primary" href="#/ordens/nova"><Plus size={19} aria-hidden /> Nova ordem</a>}
     </header>
+    <section className="workflow-strip" aria-label="Fluxo da ordem de serviço">
+      <div className="workflow-intro"><span className="workflow-kicker">FLUXO DA OFICINA</span><strong>{client ? 'Acompanhe cada etapa do seu veículo' : 'Do primeiro atendimento à entrega'}</strong></div>
+      <div className="workflow-steps">
+        <span className="workflow-step is-done"><i><FileText size={15} aria-hidden /></i><b>Recepção</b></span>
+        <ArrowRight className="workflow-arrow" size={16} aria-hidden />
+        <span className="workflow-step"><i><ClipboardList size={15} aria-hidden /></i><b>Orçamento</b></span>
+        <ArrowRight className="workflow-arrow" size={16} aria-hidden />
+        <span className="workflow-step"><i><Clock3 size={15} aria-hidden /></i><b>Aprovação</b></span>
+        <ArrowRight className="workflow-arrow" size={16} aria-hidden />
+        <span className="workflow-step"><i><Wrench size={15} aria-hidden /></i><b>Execução</b></span>
+        <ArrowRight className="workflow-arrow" size={16} aria-hidden />
+        <span className="workflow-step"><i><PackageCheck size={15} aria-hidden /></i><b>Entrega</b></span>
+      </div>
+    </section>
     {!client && <div className="metrics" aria-label="Resumo das ordens">
       {cards.map(({ label, icon: Icon, tone, value }) => <div className="metric" key={label}>
         <div className={'metric-icon ' + tone}><Icon size={21} aria-hidden /></div>
