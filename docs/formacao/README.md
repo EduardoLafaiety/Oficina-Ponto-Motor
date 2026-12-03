@@ -1,6 +1,8 @@
 # Formação em engenharia de software • Oficina Ponto Motor
 
-**Leitura contínua:** abra a apostila em [Word](Apostila-completa-Oficina-Ponto-Motor.docx) ou [PDF](Apostila-completa-Oficina-Ponto-Motor.pdf). O documento reúne os 17 módulos, exercícios, soluções, diagramas, glossário e desafio final.
+**Leitura contínua:** abra a apostila em [Word](Apostila-completa-Oficina-Ponto-Motor.docx) ou [PDF](Apostila-completa-Oficina-Ponto-Motor.pdf). O guia acompanha o projeto em 12 passos, com capturas reais do VS Code, trechos de código editáveis, exemplos, perguntas respondidas e uma demonstração completa.
+
+Para recriar o Word, execute `gerar_apostila_passo_a_passo.py` com Python, `python-docx` e Pillow. As capturas usadas estão em [imagens-vscode](imagens-vscode/).
 
 Estude o sistema que acompanha uma ordem de serviço da recepção à entrega. Você vai aprender a prever o comportamento de uma mudança, seguir os dados pelo sistema e demonstrar com evidências que a solução funciona.
 

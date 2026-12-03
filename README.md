@@ -94,3 +94,7 @@ docker run --rm --network oficina_default -e TEST_DB_URL=jdbc:postgresql://db:54
 Os sete testes HTTP exercitam sessões reais e PostgreSQL. A cobertura inclui acesso a ordens de outro cliente, aprovação de versão substituída, revisão de orçamento aprovado, proteção contra gravação desatualizada do rascunho, estoque insuficiente, competição pela última unidade e histórico até a entrega.
 
 O build do frontend está no estágio Node do Dockerfile. Para executá-lo separadamente, use `docker compose build web` ou `npm ci` e `npm run build` no diretório `frontend`.
+
+## Apostila passo a passo
+
+Para estudar o código como iniciante, abra a [apostila em PDF](docs/formacao/Apostila-completa-Oficina-Ponto-Motor.pdf) ou a [versão editável em Word](docs/formacao/Apostila-completa-Oficina-Ponto-Motor.docx). O guia traz capturas reais do VS Code, exemplos comentados e um roteiro para acompanhar a ordem da recepção à entrega.
